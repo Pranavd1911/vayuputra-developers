@@ -1,0 +1,248 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Vayuputra Developers | Building Trust. Delivering Quality.&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Vayuputra Developers - Real estate development, construction, and property marketing (open plots / flats) in Telangana &amp; Hyderabad."/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg:#0b1020; --muted:#9fb0d0; --text:#eaf0ff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent:#5eead4; --accent2:#60a5fa; --border:rgba(255,255,255,.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--shadow: 0 10px 30px rgba(0,0,0,.35); --radius:18px; --max:1100px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html,body{margin:0;padding:0;font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(1200px 600px at 10% 10%, rgba(96,165,250,.18), transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>radial-gradient(900px 500px at 90% 10%, rgba(94,234,212,.14), transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>var(--bg); color:var(--text);}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a{color:inherit;text-decoration:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container{max-width:var(--max); margin:0 auto; padding: 0 18px;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav{position:sticky; top:0; z-index:50; backdrop-filter: blur(10px); background: rgba(11,16,32,.65); border-bottom: 1px solid var(--border);}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-inner{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{display:flex; gap:10px; align-items:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.logo{width:36px;height:36px;border-radius:12px;background: linear-gradient(135deg, var(--accent2), var(--accent)); box-shadow:var(--shadow)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn{display:inline-flex; gap:8px; align-items:center; justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:10px 14px; border-radius:12px; border:1px solid rgba(94,234,212,.35);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(94,234,212,.10); color:var(--text); font-weight:700; cursor:pointer;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn:hover{transform:translateY(-1px)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ghost{border:1px solid var(--border); background: rgba(255,255,255,.04);}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero{padding:54px 0 10px;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.headline{font-size:44px;margin:0 0 12px; letter-spacing:-.6px; line-height:1.08}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sub{margin:0 0 18px;color:var(--muted);font-size:16px; line-height:1.6; max-width:65ch}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.row2{display:flex; gap:10px; flex-wrap:wrap}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{border:1px solid var(--border);background:rgba(255,255,255,.04);border-radius:var(--radius);padding:18px; box-shadow:var(--shadow)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section{padding:22px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h2{margin:0 0 12px; letter-spacing:-.3px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-3{display:grid;grid-template-columns: repeat(3, 1fr);gap:14px;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 900px){.grid-3{grid-template-columns:1fr}.headline{font-size:34px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.muted{color:var(--muted); line-height:1.6}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill{display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(96,165,250,.35);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(96,165,250,.12); padding:8px 12px; border-radius:999px; font-size:13px; width:fit-content}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill i{width:10px;height:10px;border-radius:50%; background: var(--accent2); display:inline-block}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>input, textarea, select{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width:100%; padding:12px; border-radius:14px; border:1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(0,0,0,.18); color:#fff; outline:none; font-size:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>textarea{min-height:110px; resize:vertical}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 520px){.form-grid{grid-template-columns:1fr}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer{padding:22px 0 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="nav-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a class="brand" href="#top" aria-label="Vayuputra Developers Home"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="logo"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;b&gt;Vayuputra Developers&lt;/b&gt;&lt;br/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="font-size:12px;color:#9fb0d0"&gt;Nellutla, Jangaon • Hyderabad&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="row2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn ghost" href="#marketing"&gt;Marketing Services&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn" href="#contact"&gt;Contact Us&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;main id="top" class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pill"&gt;&lt;i&gt;&lt;/i&gt; Construction • Development • Property Marketing&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 class="headline"&gt;Build. Develop.&lt;br/&gt;Market your property.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="sub"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Vayuputra Developers is a Telangana-based construction &amp; development firm operating from</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;b&gt;Nellutla, Jangaon&lt;/b&gt; with office at &lt;b&gt;JR Edifice, Snehapuri, Hyderabad&lt;/b&gt;.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>We also help owners market &lt;b&gt;open plots&lt;/b&gt; and &lt;b&gt;flats&lt;/b&gt; through professional promotion &amp; lead generation.</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="row2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a class="btn" href="#contact"&gt;Get Estimate&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a class="btn ghost" href="#marketing"&gt;Market My Property&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;About Founder&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted" style="margin:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b style="color:var(--text)"&gt;Ravi Kiran Prasad Devabathini&lt;/b&gt; leads Vayuputra Developers with a vision to deliver</p>
+<p class="p1"><span class="Apple-converted-space">        </span>durable, transparent, and high-quality residential &amp; commercial constructions across Telangana — and to help property owners</p>
+<p class="p1"><span class="Apple-converted-space">        </span>successfully sell/lease through marketing support.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Services&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;&lt;b&gt;Residential Construction&lt;/b&gt;&lt;div class="muted"&gt;Independent houses • villas • apartments&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;&lt;b&gt;Commercial Buildings&lt;/b&gt;&lt;div class="muted"&gt;Shops • offices • mixed-use&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;&lt;b&gt;Renovations &amp; Interiors&lt;/b&gt;&lt;div class="muted"&gt;Flooring • painting • false ceiling&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;&lt;b&gt;Planning &amp; Estimation&lt;/b&gt;&lt;div class="muted"&gt;Transparent budgets and timelines&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;&lt;b&gt;Turn-Key Projects&lt;/b&gt;&lt;div class="muted"&gt;End-to-end execution and handover&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;&lt;b&gt;Site Supervision&lt;/b&gt;&lt;div class="muted"&gt;Quality checks at milestones&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="marketing"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Marketing Services (Open Plots / Flats)&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted" style="margin-top:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>If you own an &lt;b&gt;open plot&lt;/b&gt; or &lt;b&gt;flat&lt;/b&gt; and want help selling/marketing it, we can support with:</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul class="muted" style="margin:0; padding-left:18px; line-height:1.9"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;b&gt;Listing &amp; promotion&lt;/b&gt; (WhatsApp, local networks, online visibility)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;b&gt;Lead handling&lt;/b&gt; (calls, enquiries, follow-ups)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;b&gt;Site visit coordination&lt;/b&gt; with genuine buyers&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;b&gt;Marketing creatives&lt;/b&gt; (basic posters, specs, pricing sheets)&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted" style="margin:12px 0 0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Share your property details and we’ll respond with the marketing plan.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="row2" style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn" href="#contact" onclick="prefillType('Marketing (Open Plot / Flat)')"&gt;Market My Property&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn ghost" id="whatsMarketing" href="#"&gt;WhatsApp for Marketing&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="contact"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Contact&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted" style="margin-top:0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b style="color:var(--text)"&gt;Owner:&lt;/b&gt; Ravi Kiran Prasad Devabathini&lt;br/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b style="color:var(--text)"&gt;Phone / WhatsApp:&lt;/b&gt; +91 9505575163&lt;br/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b style="color:var(--text)"&gt;Email:&lt;/b&gt; drkprasad14@gmail.com&lt;br/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b style="color:var(--text)"&gt;Venture Location:&lt;/b&gt; Nellutla, Jangaon, Telangana&lt;br/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b style="color:var(--text)"&gt;Office:&lt;/b&gt; JR Edifice, Snehapuri, Hyderabad</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="row2" style="margin-bottom:14px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn" id="whatsBtn" href="#"&gt;WhatsApp Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a class="btn ghost" id="callBtn" href="#"&gt;Call Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 style="margin:0 0 10px"&gt;Send Enquiry&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;form id="leadForm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;input required name="name" placeholder="Your Name" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;input required name="phone" placeholder="Phone / WhatsApp" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="form-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;select required name="type" id="enquiryType"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option value="" disabled selected&gt;Enquiry Type&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option&gt;Construction / Development&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option&gt;Marketing (Open Plot / Flat)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option&gt;Other&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;input required name="location" placeholder="Location (City/Area)" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;textarea required name="details" placeholder="Details (plot/flat size, price, timeline, requirements...)"&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn" type="submit"&gt;Submit&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="muted" style="font-size:12px;margin-top:8px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Note: This form currently shows a confirmation. Next we can connect it to Email/WhatsApp/Google Forms.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>© &lt;span id="yr"&gt;&lt;/span&gt; Vayuputra Developers • Telangana • Hyderabad</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1">&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("yr").textContent = new Date().getFullYear();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const PHONE_E164 = "919505575163";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const EMAIL = "drkprasad14@gmail.com";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function waLink(text){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return "https://wa.me/" + PHONE_E164 + "?text=" + encodeURIComponent(text);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Main buttons</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("whatsBtn").href = waLink("Hi Vayuputra Developers, I want to discuss a project.");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("callBtn").href = "tel:+91 9505575163";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Marketing button</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("whatsMarketing").href = waLink("Hi Vayuputra Developers, I want marketing support for my open plot / flat. Details: ");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Prefill enquiry type from other sections</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function prefillType(value){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sel = document.getElementById("enquiryType");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>sel.value = value;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>sel.scrollIntoView({behavior:"smooth", block:"center"});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>window.prefillType = prefillType;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Simulated submit + WhatsApp deep link with details</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("leadForm").addEventListener("submit", (e)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fd = new FormData(e.target);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const name = fd.get("name");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const phone = fd.get("phone");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const type = fd.get("type");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const location = fd.get("location");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const details = fd.get("details");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const msg =</p>
+<p class="p1">`Hi Vayuputra Developers,</p>
+<p class="p1">Name: ${name}</p>
+<p class="p1">Phone: ${phone}</p>
+<p class="p1">Enquiry: ${type}</p>
+<p class="p1">Location: ${location}</p>
+<p class="p1">Details: ${details}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// open WhatsApp with prefilled message</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.open(waLink(msg), "_blank");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>alert("Opening WhatsApp with your enquiry. If it didn’t open, please allow popups.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>e.target.reset();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
